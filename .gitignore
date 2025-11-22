@@ -1,0 +1,12 @@
+# Environnement virtuel Python
+venv/
+__pycache__/
+
+# Fichiers Python compilés
+*.pyc
+
+# Modèles (nous allons les versionner avec DVC plus tard, mais cachons temporairement le pkl)
+# models/
+
+# Artefacts MLOps générés
+metrics.txt
